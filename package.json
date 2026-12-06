@@ -1,0 +1,10 @@
+{
+  "name": "com.kenchantools.builder",
+  "version": "0.1.0",
+  "displayName": "KenChanTools Builder",
+  "description": "Android・Windows・Web・iOS と Build Profile を、1つの画面から開発用・配布用を選んでまとめてビルドする。",
+  "unity": "6000.3",
+  "author": {
+    "name": "KenChanTools"
+  }
+}

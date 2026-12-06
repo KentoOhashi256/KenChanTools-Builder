@@ -1,0 +1,16 @@
+{
+    "name": "KenChanTools.Builder.Editor",
+    "rootNamespace": "KenChanTools.Builder",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
