@@ -5,6 +5,10 @@
   "description": "Android・Windows・Web・iOS と Build Profile を、1つの画面から開発用・配布用を選んでまとめてビルドする。",
   "unity": "6000.3",
   "author": {
-    "name": "KenChanTools"
-  }
+    "name": "KentoOhashi256",
+    "url": "https://github.com/KentoOhashi256"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/KentoOhashi256/KenChanTools-Builder#readme",
+  "licensesUrl": "https://github.com/KentoOhashi256/KenChanTools-Builder/blob/main/LICENSE.md"
 }
